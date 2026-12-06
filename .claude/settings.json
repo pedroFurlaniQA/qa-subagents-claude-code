@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest:*)",
+      "Bash(pytest:*)",
+      "Edit(./qa-output/**)"
+    ],
+    "deny": [
+      "Read(./docs/**)",
+      "Edit(./app/**)",
+      "Edit(./stories/**)"
+    ]
+  }
+}
